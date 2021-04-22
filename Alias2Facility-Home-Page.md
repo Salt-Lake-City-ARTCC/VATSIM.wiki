@@ -1,1 +1,0 @@
-# Welcome to the Alias2Facility home page!
