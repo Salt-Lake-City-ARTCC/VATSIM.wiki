@@ -1,1 +1,0 @@
-# Welcome to Jackson's VATSIM automation wiki.
