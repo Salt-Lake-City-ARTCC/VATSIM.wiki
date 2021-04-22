@@ -1,0 +1,2 @@
+Alias2Facility is distributed as a .zip file.
+1. Download the [.zip file](https://github.com/CrazyKidJack/VATSIM/releases/download/v1.0.0-beta.0.0.0/Alias2Facility_Win.zip) from the [latest release](https://github.com/CrazyKidJack/VATSIM/releases/latest).
