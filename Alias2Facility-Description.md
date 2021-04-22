@@ -1,1 +1,1 @@
-Alias2Facility is a simple C++ program that converts VRC alias files to XML and automatically adds that XML to gzipped facility files specified on the command line.
+Alias2Facility is a simple C++ CLI program that converts VRC alias files to XML and automatically adds that XML to gzipped facility files specified on the command line.
